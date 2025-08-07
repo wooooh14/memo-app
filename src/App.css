@@ -1,0 +1,89 @@
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background-color: #f4f4f4;
+  justify-content: space-between;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.sidebar-header {
+  padding-bottom: 12px;
+  font-weight: bold;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.memo-list {
+  overflow-y: auto;
+}
+
+.memo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 4px;
+  background-color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.sidebar-footer {
+  text-align: center;
+  padding-top: 15px;
+}
+
+.add-button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background-color: #ddd;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.memo-container {
+  flex: 1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.memo-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  padding: 10px 15px;
+  border: none;
+}
+
+.memo-content {
+  flex: 1;
+  font-size: 16px;
+  resize: none;
+  padding: 10px 15px;
+  border: none;
+}
+
+.delete-button {
+  color: red;
+  border: none;
+  font-weight: bold;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.empty-memo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: auto;
+  font-size: 30px;
+  font-weight: bold;
+}
